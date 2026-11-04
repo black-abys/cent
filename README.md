@@ -10,6 +10,8 @@ This project is not affiliated with Investec, OfferZen, or the people named in t
 
 ![Overview: 1.3 cents a transaction against R2.00](docs/screenshots/overview.png)
 
+[Demo: correct Engen Quick Shop and the other rows follow](docs/demo.mp4)
+
 ## Run locally
 
 Docker Compose is the whole app: Postgres, the API, and the built UI.
