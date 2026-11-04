@@ -1,0 +1,2107 @@
+{
+  "seed": 20221011,
+  "holder": "Demo cardholder",
+  "note": "Fictional Johannesburg statement. Labels are the authoring intent, including the Engen Quick Shop miss.",
+  "rows": [
+    {
+      "uuid": "24306c83-2d4f-444e-9f6b-092e0abad302",
+      "merchantName": "TRAFALGAR SANDTON LEASE",
+      "mcc": "6513",
+      "expectedCategory": "Rent",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1a1be3dc-32fd-484d-abe2-de815574ae1b",
+      "merchantName": "ESKOM HOLDINGS SOC",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d918b5fb-ee3f-42c2-a3f8-cbc4361826ab",
+      "merchantName": "UBR TRIP JHB",
+      "mcc": "",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "710c9838-bf42-49ef-9203-e22680185a8b",
+      "merchantName": "NETFLIX.COM",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c26d40fc-f3ac-4987-8493-6d8670e3857d",
+      "merchantName": "CHECKERS HYPER FOURWAYS",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d7242758-e249-47f5-9301-84004ffd0036",
+      "merchantName": "DIS-CHEM PHARMACY",
+      "mcc": "5912",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8004c3d0-7523-47f3-8225-270d7bd1558b",
+      "merchantName": "SHOWMAX",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "dfac9b9e-afc6-4d26-889c-47af73e954b8",
+      "merchantName": "ENGEN QUICK SHOP SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": true
+    },
+    {
+      "uuid": "094b74f2-f889-4bd7-bb81-e50f2a97c4fe",
+      "merchantName": "SPOTIFY",
+      "mcc": "5815",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "48fb1fdb-c428-4e32-acff-a512c4d60053",
+      "merchantName": "SHELL GRAYSTON DRIVE",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8178f34c-805f-4f36-a1c7-2b9bafe17ab1",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "bc15990d-290f-40d7-bc66-5bf9b267553e",
+      "merchantName": "CHECKERS SIXTY60",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "552f71d7-9d7a-4d7c-b434-031ecbcff7f4",
+      "merchantName": "CHECKERS SIXTY60",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8dc4dff4-b89b-405b-b87f-f2e4e01ce368",
+      "merchantName": "VODACOM CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "9d76adae-bb00-4ad9-a748-83025c837ceb",
+      "merchantName": "WOLWORTHS ROSEBANK",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c903cdf6-950c-49a1-a739-6b590d3bd768",
+      "merchantName": "WOOLWORTHS SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "0d86bc79-c932-4339-b3ee-9c5897b7e428",
+      "merchantName": "SPTFY FAMILY",
+      "mcc": "",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "0978b37a-49fd-4d85-908e-483ee5a4bd1c",
+      "merchantName": "MTN CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "471e9ad7-56fc-476f-b0f4-79ebb260ffe0",
+      "merchantName": "CHCKERS FOURWAYS",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2023375e-ac40-421d-addd-82ac3d216454",
+      "merchantName": "THE WHIPPET COFFEE BAR",
+      "mcc": "",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2a1059c2-9c4a-4e4d-96c6-800d80349659",
+      "merchantName": "TELKOM LTE",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "28ac4beb-ae7a-4807-a27a-8a2dfa377421",
+      "merchantName": "RAIN 5G",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "da317f73-9460-4bf7-9219-e9ee04c91020",
+      "merchantName": "UBER EATS",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1275e10e-de2f-4ceb-acaa-96c88c3c02b4",
+      "merchantName": "NETFLX.COM",
+      "mcc": "",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "897bbb2e-6cf0-4471-980b-2c38f1ead1c9",
+      "merchantName": "INCREDIBLE CONNECTION",
+      "mcc": "5732",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "b02b419d-a114-414c-ae22-b01f24fb91d5",
+      "merchantName": "CITY POWER PREPAID",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "49b9264f-f40d-477e-a343-580de15b6f03",
+      "merchantName": "UBR TRIP JHB",
+      "mcc": "",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "79757a78-cc75-4a80-90f5-399cbcf4f89d",
+      "merchantName": "SPAR NORWOOD",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d6040203-fbcf-4fa5-942a-40ff10a717b3",
+      "merchantName": "GAUTRN SANDTON",
+      "mcc": "",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1d89d734-fde1-4e92-829b-f391555ab9e1",
+      "merchantName": "WOOLWORTHS FOOD HYDE PARK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "27acfd32-188f-4116-81f7-df8ddeddf647",
+      "merchantName": "ENGEN SANDTON",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "41e9496e-d198-4d84-a8a9-5e043d48025b",
+      "merchantName": "RAND WATER",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "96cd7ca8-08a5-4a06-a58e-3eb91c165940",
+      "merchantName": "UBER TRIP",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "cb581446-eaf5-4d50-be35-749a4c357520",
+      "merchantName": "NETFLX.COM",
+      "mcc": "",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d220a07b-f828-4748-9998-2e1158583a0a",
+      "merchantName": "FOOD LOVERS MARKET PARKHURST",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "03c35785-fb1a-43ef-95d2-358a10518dba",
+      "merchantName": "CHECKERS SIXTY60",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "e0a517ee-be2f-4ffe-8a78-bd5673b3a594",
+      "merchantName": "ACME DIGITAL PAYROLL",
+      "mcc": "",
+      "expectedCategory": "Income",
+      "knownMiss": false
+    },
+    {
+      "uuid": "b29151f6-7381-4a79-b62c-d12e97e69be7",
+      "merchantName": "MR PRICE SANDTON",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "20bfbc41-ad5a-45e4-8a86-cda0ee8cb318",
+      "merchantName": "RAND WATER",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5c6125e0-a226-4626-947d-61ef22ff56e2",
+      "merchantName": "CHECKERS HYPER FOURWAYS",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8e03bb79-24ae-40c3-87fa-e7c2929b2b7d",
+      "merchantName": "WOOLWORTHS SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "00f762d3-d60c-47f3-96ac-1baf78b990f4",
+      "merchantName": "WOOLWORTHS SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d63ae6b3-2a46-4a76-8c93-16e478a0dc43",
+      "merchantName": "TRAFALGAR SANDTON LEASE",
+      "mcc": "6513",
+      "expectedCategory": "Rent",
+      "knownMiss": false
+    },
+    {
+      "uuid": "23fc5661-2432-4633-bd97-dd6ad4b5683d",
+      "merchantName": "UBER EATS",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "410d774e-919c-4d88-91ab-95d459072ac3",
+      "merchantName": "TAKEALOT.COM",
+      "mcc": "5311",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d56f2077-e6b7-4da8-b91e-7f1bdc9640d8",
+      "merchantName": "CITY OF JOHANNESBURG RATES",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "50fb3892-7cd5-4f8f-b43c-13eabca41707",
+      "merchantName": "NETFLIX.COM",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "eb5ca1ff-fd60-474a-862d-1ab678bf4a1c",
+      "merchantName": "SHOWMAX",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "80912a0d-af95-4e1f-88c2-f9c28a0730e1",
+      "merchantName": "SPAR NORWOOD",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "dceec8d2-ab34-49b0-9229-b99ad547fc05",
+      "merchantName": "SPOTIFY",
+      "mcc": "5815",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "6085c29d-f17d-466e-84af-769c59d45a05",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "825bb509-22f9-454c-bbe2-89aaa84e0640",
+      "merchantName": "CHECKERS HYPER FOURWAYS",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "0bcb4400-0172-4afa-99aa-4090374a89be",
+      "merchantName": "WOOLWORTHS FOOD HYDE PARK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "333ff72a-026b-409f-814c-dc3b439cb6ae",
+      "merchantName": "UBER EATS",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8b16b1b7-e255-459c-8750-5edfc5c9e458",
+      "merchantName": "VODACOM CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "08642c38-4e00-466d-806a-dde0afcdbff0",
+      "merchantName": "WOLWORTHS ROSEBANK",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "169e239b-c9d7-4b99-b234-98265dba0887",
+      "merchantName": "UBER TRIP",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c2b85dba-fc29-46b3-a0d7-c6b12e380037",
+      "merchantName": "MTN CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "0c452eed-dc51-4206-b01f-b897cc89ef03",
+      "merchantName": "STER KINEKOR ROSEBANK",
+      "mcc": "7832",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "e390d32d-0b81-4d0a-82b0-3884fb362a72",
+      "merchantName": "TELKOM LTE",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "fe703b3b-20e4-4761-aad9-61d0fff6d77e",
+      "merchantName": "NANDOS ROSEBANK",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "055cda16-8c28-43e5-8897-9981fb36583f",
+      "merchantName": "GAUTRN SANDTON",
+      "mcc": "",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1ed562da-7f00-4a03-8e78-0c9db2353a81",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "afb1ba9f-f2ea-492d-8667-bc4fc939727f",
+      "merchantName": "RAIN 5G",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "cfe0f5c9-2654-44be-a2a2-478c5d9f239c",
+      "merchantName": "THE WHIPPET COFFEE BAR",
+      "mcc": "",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "df7ec1ae-635c-4c43-bf12-cbf3a57b1fdf",
+      "merchantName": "NANDOS ROSEBANK",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "f22829e3-1700-4c3e-9741-52db94e16ed9",
+      "merchantName": "THE WHIPPET COFFEE BAR",
+      "mcc": "",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "f9f7d20e-4ebc-4e1c-bd1c-d12cbb86498e",
+      "merchantName": "STER KINEKOR ROSEBANK",
+      "mcc": "7832",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "386da0ef-a47b-4049-9b47-2d702e1e6a3a",
+      "merchantName": "MR D FOOD",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d2fe475f-fb05-4ede-bc85-53e07eee87b0",
+      "merchantName": "CITY POWER PREPAID",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "6255b7e8-7a1f-431f-b71e-0b1b8f2a9235",
+      "merchantName": "WOLWORTHS ROSEBANK",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "63d767a3-5fbb-486a-87c1-fac4a3f956fc",
+      "merchantName": "TAKEL0T.COM",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "853c0e52-6de8-4be4-ad2c-bc0b44f7be6c",
+      "merchantName": "POS PURCHASE",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "a000ca93-d7bf-418d-b54e-2a0ef7613100",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "77120125-7694-434d-89d4-1c100a245810",
+      "merchantName": "INCREDIBLE CONNECTION",
+      "mcc": "5732",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "94fe47fb-09a6-4c32-98a7-05ad3ba0a08e",
+      "merchantName": "RECURRING CARD",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "639f7b34-7f62-4365-bf1d-2412ddf04c8e",
+      "merchantName": "UBER EATS",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "573ed346-4b40-44c1-8775-f00b3355456f",
+      "merchantName": "SUPERBALIST",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "78e7bafd-c345-460b-8919-86f08eee1705",
+      "merchantName": "VIDA E CAFFE",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c0c0525a-f101-4ce9-bcbf-e18c8c178e82",
+      "merchantName": "WOOLWORTHS FOOD HYDE PARK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "caed1cca-67ae-4cd4-b6cf-925087790ce3",
+      "merchantName": "ACME DIGITAL PAYROLL",
+      "mcc": "",
+      "expectedCategory": "Income",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ec45b6d3-350f-4cdf-b017-51fa682b09bd",
+      "merchantName": "TAKEALOT.COM",
+      "mcc": "5311",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "dada9aa2-8a68-4fc9-95d2-9603faa99cca",
+      "merchantName": "BP OXFORD ROAD",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "40548f2f-e7fd-4639-847a-932a39df9c67",
+      "merchantName": "UBER EATS",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "568a777f-7894-4f03-945d-9571b86dbb80",
+      "merchantName": "DIS-CHEM PHARMACY",
+      "mcc": "5912",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "725f5b28-baf6-4c7a-bb82-bee1b963cc8e",
+      "merchantName": "TAKEALOT.COM",
+      "mcc": "5311",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "7c28901a-aa6e-4db6-8084-9c403b56a0f4",
+      "merchantName": "UBER TRIP",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d76f16f0-c200-4bde-a053-a2738b8e6491",
+      "merchantName": "OCEAN BASKET MELVILLE",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "f21241a3-2bc5-4e2c-8de4-d95f508422e5",
+      "merchantName": "ENGEN QUICK SHOP SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": true
+    },
+    {
+      "uuid": "0878f42a-809e-40d4-856b-9001f58e0ed6",
+      "merchantName": "SPUR FOURWAYS",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8153e3c5-ef63-4d81-9b93-a5ddb4ff3c5d",
+      "merchantName": "POS PURCHASE",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c92fa71b-471b-482c-bec0-c1e7fba3e0c3",
+      "merchantName": "GAUTRAIN PARK STATION",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "3b060de8-8f8c-4a12-a671-c2b5a43f1600",
+      "merchantName": "TRAFALGAR SANDTON LEASE",
+      "mcc": "6513",
+      "expectedCategory": "Rent",
+      "knownMiss": false
+    },
+    {
+      "uuid": "4f7c5943-ca5c-4c78-a294-b6bcffb07acf",
+      "merchantName": "ENGEN QUICK SHOP SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": true
+    },
+    {
+      "uuid": "7e9419e6-4e68-41bd-a25f-f1964cc1065c",
+      "merchantName": "VIDA E CAFFE",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1077cd07-675a-4452-9309-0a827a96d065",
+      "merchantName": "CITY OF JOHANNESBURG RATES",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "040f6c91-e1b6-4128-ae49-0a32261e5cec",
+      "merchantName": "CITY OF JOHANNESBURG RATES",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "83339d35-219f-4f03-a9bb-ceba801397cc",
+      "merchantName": "NETFLIX.COM",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "91cb0088-69d9-4498-ae25-d08e3a07654a",
+      "merchantName": "COTTON ON SANDTON",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d6344827-3c5c-4e2e-a805-d4114aa56fe0",
+      "merchantName": "GAUTRAIN BUS SANDTON",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1752143c-6cc9-4135-be82-2ec9b0d31a16",
+      "merchantName": "SPAR NORWOOD",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1e4eff26-94a4-42fe-9142-55df94b869f3",
+      "merchantName": "SHOWMAX",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2cd51ca4-5d87-4955-b050-b7d491663776",
+      "merchantName": "4TH AVENUE BOOKS",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "314ac136-6661-4397-ba80-eee251177db3",
+      "merchantName": "SPOTIFY",
+      "mcc": "5815",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "34f8a200-a969-4585-a841-552a195b75ad",
+      "merchantName": "PICK N PAY ROSEBANK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "6c44bf45-7e02-47d5-9e1a-2a00c5c63b27",
+      "merchantName": "SPUR FOURWAYS",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "674a16b4-a227-45de-ade0-080f45dfa03e",
+      "merchantName": "VODACOM CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "7b18dbce-022e-45f0-bc34-d94a695695de",
+      "merchantName": "LANCET LABORATORIES",
+      "mcc": "8011",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "dbf6d616-bf0f-4d01-8053-b9d551d19ea8",
+      "merchantName": "GAUTRAIN BUS SANDTON",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "02971544-8ba9-4289-8878-6267e602bb64",
+      "merchantName": "ESKOM HOLDINGS SOC",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5adcd364-20c7-4287-ae9a-c6b1bcf97c89",
+      "merchantName": "WOOLWORTHS SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c60a86f2-e330-4c67-bc4d-243548984b30",
+      "merchantName": "4TH AVENUE BOOKS",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "cbb11c9a-e3e7-4a5e-9a22-b2f435371f3b",
+      "merchantName": "MTN CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "008ac945-4393-4429-b8bc-692b647c9abe",
+      "merchantName": "SASOL DELTA",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2b60e744-20e8-442a-9056-2a2a95777f16",
+      "merchantName": "CITY OF JOHANNESBURG RATES",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ade895f1-da36-49a1-8683-6fadc2259a5a",
+      "merchantName": "TELKOM LTE",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c5ffad18-6c25-4a85-8762-4ff53db93f6f",
+      "merchantName": "RAIN 5G",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d891e3a9-5a52-4f60-8166-ba768af690fe",
+      "merchantName": "BP OXFORD ROAD",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "43fed876-29a0-4b67-9695-eadfc902316e",
+      "merchantName": "GAUTRAIN PARK STATION",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "606422a0-5c57-470b-985e-51e5a3d9266e",
+      "merchantName": "POS PURCHASE",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "cf1dee81-6d23-4ae2-b2e2-8788735fccdd",
+      "merchantName": "MR D FOOD",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "56047a21-1f19-4a9e-8cb6-39a55a3c8168",
+      "merchantName": "CHECKERS HYPER FOURWAYS",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d6d50775-f0f7-4041-973a-eafdca1364f6",
+      "merchantName": "THE WHIPPET COFFEE BAR",
+      "mcc": "",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "dbc053f3-2343-4509-8225-3b21c4dfae5f",
+      "merchantName": "CITY POWER PREPAID",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "e67365cf-2ff3-45a1-a805-14ef408b2f83",
+      "merchantName": "COTTON ON SANDTON",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "106cf4a3-2200-4de0-8625-92cab67ffb16",
+      "merchantName": "4TH AVENUE BOOKS",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1f0a1722-c007-452b-b0df-e179d9156fa1",
+      "merchantName": "TAKEALOT.COM",
+      "mcc": "5311",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c69c2fe8-5d8d-4cb1-b886-4833b998b3a8",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8691baba-2810-45f4-a610-861a16fae817",
+      "merchantName": "MR PRICE SANDTON",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "eeb42865-1e0f-4f6c-9354-3895628f7e6e",
+      "merchantName": "CARD NOT PRESENT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2bee94e0-121a-411b-8904-6a36afbdfcf8",
+      "merchantName": "ENGEN SANDTON",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "513371c8-62be-4e89-84fc-ae42952408e2",
+      "merchantName": "SHWMAX",
+      "mcc": "",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c134caae-69b7-41e0-bbf5-86f908aa2677",
+      "merchantName": "CAPITEC IMMEDIATE TRANSFER",
+      "mcc": "6012",
+      "expectedCategory": "Transfers",
+      "knownMiss": false
+    },
+    {
+      "uuid": "e9d4004d-ab93-4141-9b23-743141f75e5f",
+      "merchantName": "MCDONALDS KILLARNEY",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "0ddf10c5-f49d-4a46-b369-6b8c61cd83d6",
+      "merchantName": "UBER TRIP",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2d01345f-5440-47d1-a9b2-06e04c3fe618",
+      "merchantName": "PICK N PAY ROSEBANK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2eb4c52b-9b80-49f9-99e6-d856add368ec",
+      "merchantName": "VIDA E CAFFE",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5a364c8f-d439-48f3-82ea-c83021ef5e15",
+      "merchantName": "CLIKS PHARMACY",
+      "mcc": "",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "6a2b4a4e-c802-424e-bd41-0bc2b735ab22",
+      "merchantName": "RAND WATER",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "7f508eb2-60dd-4e5c-8d78-5e0a1972ab57",
+      "merchantName": "MR D FOOD",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "a6362572-2714-4050-8cf2-61187c665f95",
+      "merchantName": "ACME DIGITAL PAYROLL",
+      "mcc": "",
+      "expectedCategory": "Income",
+      "knownMiss": false
+    },
+    {
+      "uuid": "89bac7bd-d76d-477a-a862-9a6402c9cdd9",
+      "merchantName": "CAPITEC IMMEDIATE TRANSFER",
+      "mcc": "6012",
+      "expectedCategory": "Transfers",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8ac4b030-0ad3-4d79-898e-420925c725ff",
+      "merchantName": "KAUAI SANDTON CITY",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "97c6f246-dd9c-469e-aa1c-9ed5391c2bbf",
+      "merchantName": "WOOLWORTHS SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ad5497ea-ee9f-4027-8d8d-3f3e0244f31d",
+      "merchantName": "GAUTRAIN PARK STATION",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "54f51644-586a-4fa4-b062-2a3fcc7c7799",
+      "merchantName": "WOOLWORTHS SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "fc860ca2-51c6-48c5-acf4-2fc3d47c43c7",
+      "merchantName": "GAUTRN SANDTON",
+      "mcc": "",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "fb409bcb-88ee-4031-a60a-1f8a09aa80c1",
+      "merchantName": "KFC BRIXTON",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "64201949-4f72-43ab-be3e-0b1021c3409f",
+      "merchantName": "SPAR NORWOOD",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d9737d5a-a1ab-4973-9a45-057e210cf400",
+      "merchantName": "SUPERBALIST",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "bc86c5a0-a40e-4dd3-b4c0-c6b0f08f6ad9",
+      "merchantName": "TRAFALGAR SANDTON LEASE",
+      "mcc": "6513",
+      "expectedCategory": "Rent",
+      "knownMiss": false
+    },
+    {
+      "uuid": "3dc668df-260d-420e-9d6e-3920adb8339b",
+      "merchantName": "NETFLIX.COM",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c945a66a-e3e0-46c1-a5ea-86ee87de95bf",
+      "merchantName": "STER KINEKOR ROSEBANK",
+      "mcc": "7832",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "6f1b76e6-a3ef-4ba4-b41c-fecefe417e05",
+      "merchantName": "CAPITEC IMMEDIATE TRANSFER",
+      "mcc": "6012",
+      "expectedCategory": "Transfers",
+      "knownMiss": false
+    },
+    {
+      "uuid": "71378488-fbd3-4f1a-a3e6-b436fdb11760",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ae946e33-b77b-4608-8d7a-f9c13e4d7302",
+      "merchantName": "SHOWMAX",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "84d45825-035e-4c62-986c-1d93fb1c8ec0",
+      "merchantName": "SPOTIFY",
+      "mcc": "5815",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "4853697f-0bae-4723-b5d7-d6dfd28725a5",
+      "merchantName": "MR D FOOD",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "3b988002-9286-4a7b-9491-18f4235bd64b",
+      "merchantName": "PICK N PAY ROSEBANK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "618c7f6b-861e-4767-bc83-366ed72e3e9c",
+      "merchantName": "VODACOM CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c205205a-4490-4536-8183-1f273cffacad",
+      "merchantName": "FOOD LOVERS MARKET PARKHURST",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "af0822d8-a4e7-4af3-8d5c-db5d8617d546",
+      "merchantName": "DIS-CHEM PHARMACY",
+      "mcc": "5912",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ede642b5-5849-4d0b-aec7-04dcba3b96e3",
+      "merchantName": "4TH AVENUE BOOKS",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ac22bb05-42c5-4e16-b829-bf82327bc0bd",
+      "merchantName": "MTN CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c0f01194-87b3-40c2-bfe4-bffa531833d9",
+      "merchantName": "SPAR NORWOOD",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5f61988e-e41d-4f32-a78d-15cca5eb465a",
+      "merchantName": "CITY OF JOHANNESBURG RATES",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "70b6de8c-9eb9-4f46-8812-c788debe27aa",
+      "merchantName": "POS PURCHASE",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "970e8410-53cf-47c8-91ae-8aba60785f7c",
+      "merchantName": "ENGEN SANDTON",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "248b0a2a-13b9-4b36-b184-dbef3f79344f",
+      "merchantName": "TELKOM LTE",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "24e5a822-f318-49a0-b8af-4a5124fcfb93",
+      "merchantName": "ENGEN QUICK SHOP SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": true
+    },
+    {
+      "uuid": "57886142-4387-4ad1-9adc-cf16d1cfae61",
+      "merchantName": "PICK N PAY ROSEBANK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "58745541-6437-4cae-854c-dcb9f7018150",
+      "merchantName": "CLICKS ROSEBANK",
+      "mcc": "5912",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5a992170-937c-4578-a1a9-9ed37e36d4e9",
+      "merchantName": "CAPITEC IMMEDIATE TRANSFER",
+      "mcc": "6012",
+      "expectedCategory": "Transfers",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5fbea8f3-52c4-499a-847c-14edaa3cfdac",
+      "merchantName": "SPAR NORWOOD",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "90fde84c-7ac8-445b-ab66-29b69f73352a",
+      "merchantName": "WOOLWORTHS FOOD HYDE PARK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c5f04885-8b58-4aea-bb7c-0f88c077799a",
+      "merchantName": "WOOLWORTHS SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c772b095-a12c-46a6-b61d-4861f5c1996a",
+      "merchantName": "UBR TRIP JHB",
+      "mcc": "",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "e88b8062-9f66-4887-bb35-7a07992ea36c",
+      "merchantName": "RAIN 5G",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "eb8afe9b-f695-43bf-90be-180cd52cf6d7",
+      "merchantName": "OCEAN BASKET MELVILLE",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "78bdcd93-2d4a-4409-901f-cf856bdc66ac",
+      "merchantName": "CLICKS ROSEBANK",
+      "mcc": "5912",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "f043539b-a38b-47d0-bc65-c4e2797b70c2",
+      "merchantName": "LANCET LABORATORIES",
+      "mcc": "8011",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "19588b3b-9e86-4586-8a77-c6a1eb89b321",
+      "merchantName": "CITY POWER PREPAID",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "3a35a917-d1e5-4d63-b16e-e4f129a7a6ab",
+      "merchantName": "VIDA E CAFFE",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "45a9051f-fda2-4d3c-85be-d2fee0354bd3",
+      "merchantName": "GAUTRAIN PARK STATION",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "991710e2-575f-46e6-9237-11c11172197b",
+      "merchantName": "WOOLWORTHS FOOD HYDE PARK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "0a9ec3ed-5d52-424b-96d2-7a6919aabafd",
+      "merchantName": "PICK N PAY ROSEBANK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1e854a54-a641-41bb-88fe-13b98738628a",
+      "merchantName": "POS PURCHASE",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "9e6d2128-9393-4cc6-87e8-8102d1626d60",
+      "merchantName": "ENGN SANDTON",
+      "mcc": "",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "cdfc6007-e1d0-4379-a869-c84685a37f66",
+      "merchantName": "CLICKS ROSEBANK",
+      "mcc": "5912",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2b8865a8-5e7c-4389-a058-effd1a61adbc",
+      "merchantName": "WOOLWORTHS FOOD HYDE PARK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "4f65f0de-cf12-4e86-b45f-4776654da1e4",
+      "merchantName": "RAND WATER",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ca91a4ca-ac64-4d80-b914-a7cef0e22cb3",
+      "merchantName": "PICKNPAY HYDE PARK",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "de36972d-5dc1-4966-9c67-360a1260d0b0",
+      "merchantName": "THE WHIPPET COFFEE BAR",
+      "mcc": "",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c2986c7c-7162-4dac-b862-fd7ceca53fcd",
+      "merchantName": "VIDA E CAFFE",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2b8bbe75-4730-4ad2-8567-528675de8688",
+      "merchantName": "PICK N PAY ROSEBANK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "27240643-b6f4-462f-b16c-7542327d1403",
+      "merchantName": "CLICKS ROSEBANK",
+      "mcc": "5912",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "98d577a7-78d3-4dec-9322-848967935051",
+      "merchantName": "CHECKERS HYPER FOURWAYS",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "dfa3c3cc-41cf-4550-b547-9f7206d43331",
+      "merchantName": "ACME DIGITAL PAYROLL",
+      "mcc": "",
+      "expectedCategory": "Income",
+      "knownMiss": false
+    },
+    {
+      "uuid": "f4c5bfec-db3a-4606-a725-065fa961f6cf",
+      "merchantName": "DIS-CHEM PHARMACY",
+      "mcc": "5912",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "0636119c-1dcf-4b00-bab9-6067b14e9e16",
+      "merchantName": "SASOL DELTA",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "b5d2db3d-ff43-4e1e-a560-48082e44f4c9",
+      "merchantName": "GAUTRAIN PARK STATION",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "75031aba-8b65-4c61-ae04-554c89b174aa",
+      "merchantName": "SPUR FOURWAYS",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "e37530c4-f425-4256-bdbd-154080ed71dd",
+      "merchantName": "CHCKERS FOURWAYS",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ef204719-f710-480b-9dd2-fa1f86251d5b",
+      "merchantName": "KAUAI SANDTON CITY",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2aa37009-9ac8-4e7d-95ec-1c4dd1c22715",
+      "merchantName": "UBER TRIP",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "55901ded-0efb-4468-bc4c-45ace2f54256",
+      "merchantName": "POS PURCHASE",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "aee7fd34-4378-4e77-bffd-c7550704e729",
+      "merchantName": "MR D FOOD",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c35eb332-76a8-4171-b487-ef4d2246fa4c",
+      "merchantName": "GAUTRAIN PARK STATION",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1f0c7e97-bd33-4fee-9d70-f572598156d5",
+      "merchantName": "CHECKERS HYPER FOURWAYS",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2f0fb970-e582-4cef-91e6-34fb4b5dc7b3",
+      "merchantName": "TRAFALGAR SANDTON LEASE",
+      "mcc": "6513",
+      "expectedCategory": "Rent",
+      "knownMiss": false
+    },
+    {
+      "uuid": "aca900c7-d368-4ff8-bf48-663ceaeaaf14",
+      "merchantName": "NANDOS ROSEBANK",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "375c9112-0769-4c8a-94b3-47b8d410d664",
+      "merchantName": "ENGEN QUICK SHOP SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": true
+    },
+    {
+      "uuid": "5065fd48-b52f-446d-837b-64e9571594fe",
+      "merchantName": "NETFLIX.COM",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "74dac45c-7df3-4d8d-97a6-95b2ce3f4273",
+      "merchantName": "SHOWMAX",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "85c6811c-9a4b-4864-a89e-9009a29dec72",
+      "merchantName": "ENGEN SANDTON",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "58ac8e97-d0fe-490b-af4a-8674ef118500",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "7a738604-60e0-449c-a3a2-01c56e530af0",
+      "merchantName": "RECURRING CARD",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c6eb4811-a716-4c9a-9e1f-c04e3eb25dae",
+      "merchantName": "COTTON ON SANDTON",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "eebf7f34-e420-4ee0-b7b2-37ba70c4c1b4",
+      "merchantName": "SPOTIFY",
+      "mcc": "5815",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "52ac2ae2-3ea6-4a4d-bc39-a2d9f2a36d2b",
+      "merchantName": "UBER TRIP",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "a9c8ff5a-f24f-4b31-be9d-bea8237ff662",
+      "merchantName": "WOOLWORTHS SANDTON",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "b9c80c1a-6d70-42ea-b05e-8f683468ec3b",
+      "merchantName": "VODACOM CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "3cdca12d-b687-4e57-87e9-cebdfd4baed1",
+      "merchantName": "MTN CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "a0ab7169-bd35-4df1-bf1b-da2a928f1d22",
+      "merchantName": "WOLWORTHS ROSEBANK",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ed33652c-b7b9-44ac-9ba3-361b1d174040",
+      "merchantName": "SPAR NORWOOD",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "14074022-2f66-4af5-a646-c9fbafa83d18",
+      "merchantName": "FOOD LOVERS MARKET PARKHURST",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "b97449be-e51d-4809-9114-3046e9c32e21",
+      "merchantName": "MR PRICE SANDTON",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "1ac2bb86-c35b-4969-9d32-3dbd0061fc17",
+      "merchantName": "TELKOM LTE",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "3091c7c9-7a98-4f1c-8f44-d5e22b4b221d",
+      "merchantName": "THE WHIPPET COFFEE BAR",
+      "mcc": "",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "31da6e67-1fe0-49f5-a0c7-144f2e53b7c7",
+      "merchantName": "TAKEALOT.COM",
+      "mcc": "5311",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "02c1e959-ed75-4f4f-90f6-36b68cce7c68",
+      "merchantName": "WOOLWORTHS FOOD HYDE PARK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "3b9a89f7-f72a-40f7-8d15-f426ac960171",
+      "merchantName": "RAIN 5G",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "452e181d-8b9d-4faa-9995-de2fdd0b0185",
+      "merchantName": "UBER EATS",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "4f692943-5713-4877-b36d-997623b4a950",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "74675fb6-e1f4-4ee8-a4cd-087916320584",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ac281541-1ef8-4e14-82ad-17396e970bb3",
+      "merchantName": "4TH AVENUE BOOKS",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "37813b17-b423-42e9-aed1-630782f043fb",
+      "merchantName": "PICK N PAY ROSEBANK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "61de4d71-dce6-4238-8ff1-447b8f645171",
+      "merchantName": "MCDONALDS KILLARNEY",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2939aff9-71ca-4147-b875-7a07f97b04dd",
+      "merchantName": "CITY POWER PREPAID",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "dccb7d91-3afe-47a5-8369-1e57218268dd",
+      "merchantName": "THE WHIPPET COFFEE BAR",
+      "mcc": "",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2a90930e-5045-4ad2-acb8-6932b8c5e04e",
+      "merchantName": "GAUTRAIN PARK STATION",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d6142fa7-3705-4b44-92ba-48b7d3b0d0f4",
+      "merchantName": "KAUAI SANDTON CITY",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "3a3511f6-9ded-47c6-8bcc-3662458f04d0",
+      "merchantName": "GAUTRAIN PARK STATION",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "487aa1b2-b3bc-466c-ae1b-d73e038ae656",
+      "merchantName": "CHCKERS FOURWAYS",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "b63ca736-4c95-4199-8c67-0acbf10f51ce",
+      "merchantName": "PICK N PAY ROSEBANK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "0172baf2-829e-42d8-961a-7a3b4ac26dee",
+      "merchantName": "ACME DIGITAL PAYROLL",
+      "mcc": "",
+      "expectedCategory": "Income",
+      "knownMiss": false
+    },
+    {
+      "uuid": "89d2e1bf-5762-4fa0-8d06-89ace7cfd1a1",
+      "merchantName": "SUPERBALIST",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c4e6b7d5-5ad2-482a-8abb-176ab2bcf48d",
+      "merchantName": "KFC BRIXTON",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "4e92f665-2858-4603-af45-b0f52af0f87f",
+      "merchantName": "CLIKS PHARMACY",
+      "mcc": "",
+      "expectedCategory": "Health",
+      "knownMiss": false
+    },
+    {
+      "uuid": "f684ed5a-a4b8-4b8f-a724-dadc634eed22",
+      "merchantName": "CITY OF JOHANNESBURG RATES",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "6afe6117-25a3-4f4f-99f2-54aee66e6c26",
+      "merchantName": "SHWMAX",
+      "mcc": "",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8768f012-5262-4da6-9550-5f20802fdf66",
+      "merchantName": "MCDONALDS KILLARNEY",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5e7444c5-0539-4cb9-979d-211055bf1868",
+      "merchantName": "FOOD LOVERS MARKET PARKHURST",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c54ced95-ffc9-4135-b9ff-feeba0281a08",
+      "merchantName": "TAKEALOT.COM",
+      "mcc": "5311",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "ddef6122-9afa-44d1-9586-2d9944223a17",
+      "merchantName": "TRAFALGAR SANDTON LEASE",
+      "mcc": "6513",
+      "expectedCategory": "Rent",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8d0f6e95-0f99-4731-bc08-50a264e15c14",
+      "merchantName": "SHELL GRAYSTON DRIVE",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d3812710-926b-409f-9d08-a1eb94ce0e4c",
+      "merchantName": "NANDOS ROSEBANK",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "c1e553c0-2e00-4218-9040-dca489dd5062",
+      "merchantName": "NETFLIX.COM",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "233f6270-50df-4a60-8a7e-2f647f2a7929",
+      "merchantName": "POS PURCHASE",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "bde16597-dd70-456b-9fe6-7844fdf1ba07",
+      "merchantName": "SHOWMAX",
+      "mcc": "4899",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "4d7b4db8-af81-48cc-8aa3-29f8a2dfa997",
+      "merchantName": "SPOTIFY",
+      "mcc": "5815",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d38efc2f-755a-4c54-8d3e-6eddc42b6cd8",
+      "merchantName": "ENGN SANDTON",
+      "mcc": "",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "855aa180-25f5-4a61-9c0e-8a1171a4c04c",
+      "merchantName": "SPTFY FAMILY",
+      "mcc": "",
+      "expectedCategory": "Entertainment",
+      "knownMiss": false
+    },
+    {
+      "uuid": "bbe9fb99-dd2b-4959-aa72-b37c211ce5ae",
+      "merchantName": "CHECKERS SIXTY60",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "4591a7b4-aab3-4528-a795-33b65fd3637c",
+      "merchantName": "WOOLWORTHS FOOD HYDE PARK",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "fdd4cae4-a99e-41c0-98e5-443f7ca2b73d",
+      "merchantName": "VODACOM CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "4c378cb5-6ed5-453b-842e-a3e5d8d39e85",
+      "merchantName": "GAUTRAIN BUS SANDTON",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "53ab90d2-080a-404e-aa10-913171aa0a59",
+      "merchantName": "GAUTRAIN BUS SANDTON",
+      "mcc": "4111",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "0e1975f3-cec2-49a6-a881-2f11cc10accd",
+      "merchantName": "MTN CONTRACT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "9d6259a3-cf37-4540-b343-af51179598a0",
+      "merchantName": "NANDOS ROSEBANK",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "de11761e-6d12-416b-a2ad-69307ee91615",
+      "merchantName": "SHELL GRAYSTON DRIVE",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "25e14820-84f7-4a61-983e-6c6da53a9825",
+      "merchantName": "FOOD LOVERS MARKET PARKHURST",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "661a4787-0c20-4a67-b759-ecad9378e4ca",
+      "merchantName": "TELKOM LTE",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "6ed97f56-a0aa-4901-a4c9-a9818428afd0",
+      "merchantName": "4TH AVENUE BOOKS",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "779bd113-767a-4ab6-ac43-1542a54c9047",
+      "merchantName": "TAKEALOT.COM",
+      "mcc": "5311",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "585d0099-2421-4a6d-90c9-f5886f17a48a",
+      "merchantName": "PICKNPAY HYDE PARK",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "84aa12f0-6770-4b74-8d20-fd68d3ee2e9f",
+      "merchantName": "RAIN 5G",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "325cabac-bda2-43bb-bcbc-284660c54a13",
+      "merchantName": "MR D FOOD",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5db06f88-9fea-4e71-acf4-97e5cfe8e6bb",
+      "merchantName": "MR PRICE SANDTON",
+      "mcc": "5651",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "41c32ff9-efe1-45de-9f31-21444218770f",
+      "merchantName": "KFC BRIXTON",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "438214ec-5a1d-410b-80fe-0b4bbba9a8df",
+      "merchantName": "CITY POWER PREPAID",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    },
+    {
+      "uuid": "fc107abd-d5ec-4ebc-9a79-8213b1969611",
+      "merchantName": "BOLT",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2cca72a0-5c6c-4616-8699-fc8a9eed6e1a",
+      "merchantName": "CHECKERS HYPER FOURWAYS",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "94d8e771-45cf-453b-91c2-436049fdf18f",
+      "merchantName": "MR PRCE ONLINE",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "87ecd35f-11a3-4a12-9612-afa76d08be16",
+      "merchantName": "PICKNPAY HYDE PARK",
+      "mcc": "",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "bbc8071e-b725-4cd6-b059-544d0fbe652b",
+      "merchantName": "UBER TRIP",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5dda3b27-ff7d-4399-8767-da9c57a65165",
+      "merchantName": "UBR TRIP JHB",
+      "mcc": "",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "bd09f0fe-a7bc-4401-8464-c9bf7a68bd59",
+      "merchantName": "POS PURCHASE",
+      "mcc": "5812",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "2a253d28-c4cd-47bb-9660-98e2d44161c3",
+      "merchantName": "TAKEL0T.COM",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "34d3649b-91b4-4ff6-b7d0-8067c6f86a7a",
+      "merchantName": "THE WHIPPET COFFEE BAR",
+      "mcc": "",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "e1a63053-47fc-4623-b80e-06ad671aa596",
+      "merchantName": "KAUAI SANDTON CITY",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "55876e20-8e85-4f03-b880-354d03f45085",
+      "merchantName": "UBER TRIP",
+      "mcc": "4121",
+      "expectedCategory": "Transport",
+      "knownMiss": false
+    },
+    {
+      "uuid": "6a6d6a19-c265-4062-aae0-0a24e90bb53d",
+      "merchantName": "MR PRCE ONLINE",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "8320e28c-2ae4-4190-abb8-f69796d509db",
+      "merchantName": "ACME DIGITAL PAYROLL",
+      "mcc": "",
+      "expectedCategory": "Income",
+      "knownMiss": false
+    },
+    {
+      "uuid": "5aaddaa5-37f8-452a-8f58-acb74bfd84ec",
+      "merchantName": "VIDA E CAFFE",
+      "mcc": "5814",
+      "expectedCategory": "Eating out",
+      "knownMiss": false
+    },
+    {
+      "uuid": "33ca0aa1-1d06-4adf-b89a-b4163be9b0b3",
+      "merchantName": "TAKEL0T.COM",
+      "mcc": "",
+      "expectedCategory": "Shopping",
+      "knownMiss": false
+    },
+    {
+      "uuid": "6edeb79e-1f15-47f6-835b-2169d26e1446",
+      "merchantName": "SASOL DELTA",
+      "mcc": "5541",
+      "expectedCategory": "Fuel",
+      "knownMiss": false
+    },
+    {
+      "uuid": "96752877-19d8-4d4e-8a5e-d4b94dd68ced",
+      "merchantName": "CHECKERS HYPER FOURWAYS",
+      "mcc": "5411",
+      "expectedCategory": "Groceries",
+      "knownMiss": false
+    },
+    {
+      "uuid": "d4fe1491-b56d-4a46-8af2-72f20b698651",
+      "merchantName": "CARD NOT PRESENT",
+      "mcc": "4814",
+      "expectedCategory": "Telecoms",
+      "knownMiss": false
+    },
+    {
+      "uuid": "f084c7f8-a760-4a96-a5fd-f474a11930bf",
+      "merchantName": "ESKOM HOLDINGS SOC",
+      "mcc": "4900",
+      "expectedCategory": "Utilities",
+      "knownMiss": false
+    }
+  ]
+}

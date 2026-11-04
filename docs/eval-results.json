@@ -1,0 +1,59 @@
+{
+  "n": 40,
+  "correct": 39,
+  "accuracy": 0.975,
+  "tierAgreement": 1,
+  "byTier": {
+    "rules": {
+      "n": 17,
+      "correct": 16,
+      "accuracy": 0.9411764705882353
+    },
+    "cache": {
+      "n": 3,
+      "correct": 3,
+      "accuracy": 1
+    },
+    "mcc": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1
+    },
+    "embedding": {
+      "n": 12,
+      "correct": 12,
+      "accuracy": 1
+    },
+    "llm": {
+      "n": 2,
+      "correct": 2,
+      "accuracy": 1
+    }
+  },
+  "costs": {
+    "transactions": 40,
+    "naiveCallZar": 2,
+    "naiveTotalZar": 80,
+    "pipelineTotalZar": 4,
+    "pipelinePerTxnZar": 0.1,
+    "actualApiSpendZar": 0,
+    "llmCalls": 2,
+    "byTier": {
+      "rules": 17,
+      "cache": 3,
+      "mcc": 6,
+      "embedding": 12,
+      "llm": 2
+    }
+  },
+  "misses": [
+    {
+      "merchantName": "ENGEN QUICK SHOP SANDTON",
+      "expectedCategory": "Groceries",
+      "category": "Fuel",
+      "tier": "rules",
+      "note": "Merchant rule says fuel. MCC says groceries. A person has to correct it once."
+    }
+  ],
+  "markdown": "| Tier | Rows | Correct | Accuracy |\n| --- | ---: | ---: | ---: |\n| rules | 17 | 16 | 94.1% |\n| cache | 3 | 3 | 100.0% |\n| mcc | 6 | 6 | 100.0% |\n| embedding | 12 | 12 | 100.0% |\n| llm | 2 | 2 | 100.0% |\n| **Overall** | **40** | **39** | **97.5%** |"
+}

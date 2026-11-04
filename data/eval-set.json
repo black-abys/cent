@@ -1,0 +1,49 @@
+{
+  "note": "Labelled merchants for the tiered pipeline. Run in order: a repeated name should hit the cache. The Engen Quick Shop row is a known miss — MCC is groceries, the merchant rule says fuel.",
+  "cases": [
+    {"id": "woolies-1", "merchantName": "WOOLWORTHS SANDTON", "mcc": "5411", "expectedCategory": "Groceries", "expectedTier": "rules"},
+    {"id": "woolies-2", "merchantName": "WOOLWORTHS SANDTON", "mcc": "5411", "expectedCategory": "Groceries", "expectedTier": "cache"},
+    {"id": "uber-eats", "merchantName": "UBER EATS", "mcc": "5812", "expectedCategory": "Eating out", "expectedTier": "rules"},
+    {"id": "uber-trip", "merchantName": "UBER TRIP", "mcc": "4121", "expectedCategory": "Transport", "expectedTier": "rules"},
+    {"id": "checkers", "merchantName": "CHECKERS HYPER FOURWAYS", "mcc": "5411", "expectedCategory": "Groceries", "expectedTier": "rules"},
+    {"id": "netflix", "merchantName": "NETFLIX.COM", "mcc": "4899", "expectedCategory": "Entertainment", "expectedTier": "rules"},
+    {"id": "rent", "merchantName": "TRAFALGAR SANDTON LEASE", "mcc": "6513", "expectedCategory": "Rent", "expectedTier": "rules"},
+    {"id": "salary", "merchantName": "ACME DIGITAL PAYROLL", "mcc": "", "type": "CREDIT", "expectedCategory": "Income", "expectedTier": "rules"},
+    {"id": "vodacom", "merchantName": "VODACOM PREPAID", "mcc": "4814", "expectedCategory": "Telecoms", "expectedTier": "rules"},
+    {"id": "engen", "merchantName": "ENGEN SANDTON", "mcc": "5541", "expectedCategory": "Fuel", "expectedTier": "rules"},
+    {"id": "mr-d", "merchantName": "MR D FOOD", "mcc": "5812", "expectedCategory": "Eating out", "expectedTier": "rules"},
+    {"id": "mr-price", "merchantName": "MR PRICE SANDTON", "mcc": "5651", "expectedCategory": "Shopping", "expectedTier": "rules"},
+    {"id": "dischem", "merchantName": "DIS-CHEM PHARMACY", "mcc": "5912", "expectedCategory": "Health", "expectedTier": "rules"},
+    {"id": "city-power", "merchantName": "CITY POWER PREPAID", "mcc": "4900", "expectedCategory": "Utilities", "expectedTier": "rules"},
+    {"id": "bolt", "merchantName": "BOLT.EU", "mcc": "4121", "expectedCategory": "Transport", "expectedTier": "rules"},
+    {"id": "takealot", "merchantName": "TAKEALOT.COM", "mcc": "5311", "expectedCategory": "Shopping", "expectedTier": "rules"},
+    {"id": "spar", "merchantName": "SPAR NORWOOD", "mcc": "5411", "expectedCategory": "Groceries", "expectedTier": "rules"},
+
+    {"id": "pos-groceries", "merchantName": "POS PURCHASE", "mcc": "5411", "expectedCategory": "Groceries", "expectedTier": "mcc"},
+    {"id": "pos-fuel", "merchantName": "POS PURCHASE", "mcc": "5541", "expectedCategory": "Fuel", "expectedTier": "mcc"},
+    {"id": "pos-eats", "merchantName": "POS PURCHASE", "mcc": "5812", "expectedCategory": "Eating out", "expectedTier": "mcc"},
+    {"id": "pos-rail", "merchantName": "POS PURCHASE", "mcc": "4111", "expectedCategory": "Transport", "expectedTier": "mcc"},
+    {"id": "cnp-airtime", "merchantName": "CARD NOT PRESENT", "mcc": "4814", "expectedCategory": "Telecoms", "expectedTier": "mcc"},
+    {"id": "recur-stream", "merchantName": "RECURRING CARD", "mcc": "4899", "expectedCategory": "Entertainment", "expectedTier": "mcc"},
+
+    {"id": "typo-woolies", "merchantName": "WOLWORTHS ROSEBANK", "mcc": "", "expectedCategory": "Groceries", "expectedTier": "embedding"},
+    {"id": "typo-checkers", "merchantName": "CHCKERS FOURWAYS", "mcc": "", "expectedCategory": "Groceries", "expectedTier": "embedding"},
+    {"id": "typo-pnp", "merchantName": "PICKNPAY HYDE PARK", "mcc": "", "expectedCategory": "Groceries", "expectedTier": "embedding"},
+    {"id": "typo-takealot", "merchantName": "TAKEL0T.COM", "mcc": "", "expectedCategory": "Shopping", "expectedTier": "embedding"},
+    {"id": "typo-netflix", "merchantName": "NETFLX.COM", "mcc": "", "expectedCategory": "Entertainment", "expectedTier": "embedding"},
+    {"id": "typo-uber", "merchantName": "UBR TRIP JHB", "mcc": "", "expectedCategory": "Transport", "expectedTier": "embedding"},
+    {"id": "typo-gautrain", "merchantName": "GAUTRN SANDTON", "mcc": "", "expectedCategory": "Transport", "expectedTier": "embedding"},
+    {"id": "typo-clicks", "merchantName": "CLIKS PHARMACY", "mcc": "", "expectedCategory": "Health", "expectedTier": "embedding"},
+    {"id": "typo-engen", "merchantName": "ENGN SANDTON", "mcc": "", "expectedCategory": "Fuel", "expectedTier": "embedding"},
+    {"id": "typo-spotify", "merchantName": "SPTFY FAMILY", "mcc": "", "expectedCategory": "Entertainment", "expectedTier": "embedding"},
+    {"id": "typo-showmax", "merchantName": "SHWMAX", "mcc": "", "expectedCategory": "Entertainment", "expectedTier": "embedding"},
+    {"id": "typo-mrprice", "merchantName": "MR PRCE ONLINE", "mcc": "", "expectedCategory": "Shopping", "expectedTier": "embedding"},
+
+    {"id": "whippet-1", "merchantName": "THE WHIPPET COFFEE BAR", "mcc": "", "expectedCategory": "Eating out", "expectedTier": "llm"},
+    {"id": "whippet-2", "merchantName": "The Whippet Coffee Bar", "mcc": "", "expectedCategory": "Eating out", "expectedTier": "cache"},
+    {"id": "books-1", "merchantName": "4TH AVENUE BOOKS", "mcc": "", "expectedCategory": "Shopping", "expectedTier": "llm"},
+    {"id": "books-2", "merchantName": "4TH AVENUE BOOKS", "mcc": "", "expectedCategory": "Shopping", "expectedTier": "cache"},
+
+    {"id": "quick-shop", "merchantName": "ENGEN QUICK SHOP SANDTON", "mcc": "5411", "expectedCategory": "Groceries", "expectedTier": "rules", "knownMiss": true, "note": "Merchant rule says fuel. MCC says groceries. A person has to correct it once."}
+  ]
+}

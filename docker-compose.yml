@@ -1,0 +1,43 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: cent
+      POSTGRES_PASSWORD: cent
+      POSTGRES_DB: cent
+    ports:
+      - "54329:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cent -d cent"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - cent_pg:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    environment:
+      DATABASE_URL: postgres://cent:cent@db:5432/cent
+      PORT: "4317"
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      USDZAR: ${USDZAR:-18.50}
+    ports:
+      - "4317:4317"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+    ports:
+      - "4318:80"
+    depends_on:
+      - api
+
+volumes:
+  cent_pg:

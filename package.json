@@ -1,0 +1,18 @@
+{
+  "name": "cent",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Cost-aware categoriser for Investec-style card transactions.",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix web",
+    "dev": "concurrently -n api,web -c green,blue \"npm run dev --prefix server\" \"npm run dev --prefix web\"",
+    "test": "npm test --prefix server",
+    "eval": "npm run eval --prefix server",
+    "generate": "npm run generate --prefix server",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

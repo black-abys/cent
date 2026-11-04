@@ -1,0 +1,460 @@
+{
+  "name": "Cent — categorise one transaction",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "cent-categorise",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "a1b2c3d4-0001-4000-8000-000000000001",
+      "name": "Incoming transaction",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        240,
+        300
+      ],
+      "webhookId": "cent-categorise"
+    },
+    {
+      "parameters": {
+        "language": "javaScript",
+        "jsCode": "// Fold the narrative the same way the Node service does, then apply the free tiers.\n// Embeddings stay in the Node service; this workflow is cache + rules + MCC + one LLM call.\nconst body = $json.body ?? $json;\n\nfunction normalise(raw) {\n  return String(raw || '')\n    .toUpperCase()\n    .replace(/&/g, ' AND ')\n    .replace(/['’`]/g, '')\n    .replace(/([A-Z])0(?=[A-Z])/g, '$1O')\n    .replace(/[^A-Z0-9]+/g, ' ')\n    .replace(/\\s+/g, ' ')\n    .trim();\n}\n\nfunction has(name, word) {\n  return (' ' + name + ' ').includes(' ' + word + ' ');\n}\n\nconst rules = [\n  [['UBER EATS', 'UBEREATS'], 'Eating out'],\n  [['MR PRICE', 'MRPRICE'], 'Shopping'],\n  [['MR D', 'MRD'], 'Eating out'],\n  [['WOOLWORTHS', 'WOOLWORTH'], 'Groceries'],\n  [['CHECKERS'], 'Groceries'],\n  [['PICK N PAY'], 'Groceries'],\n  [['SPAR'], 'Groceries'],\n  [['FOOD LOVERS'], 'Groceries'],\n  [['NANDOS'], 'Eating out'],\n  [['KAUAI'], 'Eating out'],\n  [['VIDA'], 'Eating out'],\n  [['MCDONALDS'], 'Eating out'],\n  [['KFC'], 'Eating out'],\n  [['SPUR'], 'Eating out'],\n  [['OCEAN BASKET'], 'Eating out'],\n  [['UBER'], 'Transport'],\n  [['BOLT'], 'Transport'],\n  [['GAUTRAIN'], 'Transport'],\n  [['ENGEN'], 'Fuel'],\n  [['SHELL'], 'Fuel'],\n  [['SASOL'], 'Fuel'],\n  [['BP'], 'Fuel'],\n  [['CITY POWER'], 'Utilities'],\n  [['ESKOM'], 'Utilities'],\n  [['CITY OF JOHANNESBURG'], 'Utilities'],\n  [['RAND WATER'], 'Utilities'],\n  [['VODACOM'], 'Telecoms'],\n  [['MTN'], 'Telecoms'],\n  [['TELKOM'], 'Telecoms'],\n  [['RAIN'], 'Telecoms'],\n  [['NETFLIX'], 'Entertainment'],\n  [['SHOWMAX'], 'Entertainment'],\n  [['SPOTIFY'], 'Entertainment'],\n  [['STER KINEKOR'], 'Entertainment'],\n  [['TAKEALOT'], 'Shopping'],\n  [['SUPERBALIST'], 'Shopping'],\n  [['COTTON ON'], 'Shopping'],\n  [['INCREDIBLE CONNECTION'], 'Shopping'],\n  [['DIS CHEM', 'DISCHEM'], 'Health'],\n  [['CLICKS'], 'Health'],\n  [['LANCET'], 'Health'],\n  [['TRAFALGAR'], 'Rent'],\n  [['SALARY', 'PAYROLL'], 'Income'],\n  [['CAPITEC'], 'Transfers'],\n];\n\nconst mcc = {\n  '5411': 'Groceries', '5499': 'Groceries', '5812': 'Eating out', '5814': 'Eating out',\n  '4121': 'Transport', '4111': 'Transport', '5541': 'Fuel', '5542': 'Fuel',\n  '4900': 'Utilities', '4814': 'Telecoms', '4899': 'Entertainment', '5815': 'Entertainment',\n  '7832': 'Entertainment', '5311': 'Shopping', '5651': 'Shopping', '5732': 'Shopping',\n  '5912': 'Health', '8011': 'Health', '6513': 'Rent', '6012': 'Transfers',\n};\n\nconst merchantName = body.merchantName || body.description || '';\nconst normalisedName = normalise(merchantName);\nlet category = null;\nlet tier = null;\nfor (const [words, label] of rules) {\n  if (words.some((word) => has(normalisedName, word))) {\n    category = label;\n    tier = 'rules';\n    break;\n  }\n}\nconst code = body.mcc ? String(body.mcc).padStart(4, '0') : '';\nif (!category && mcc[code]) {\n  category = mcc[code];\n  tier = 'mcc';\n}\n\nconst labels = ['Groceries','Eating out','Transport','Fuel','Utilities','Telecoms','Entertainment','Shopping','Health','Rent','Income','Transfers','Uncategorised'];\nconst llmPrompt = [\n  'Labels: ' + labels.join(', '),\n  'Merchant: ' + merchantName,\n  'MCC: ' + (body.mcc || 'unknown'),\n  'Type: ' + (body.type || 'DEBIT'),\n  'Reply with one label.',\n].join('\\n');\n\nreturn [{\n  json: {\n    ...body,\n    merchantName,\n    normalisedName,\n    category,\n    tier,\n    needsLlm: !category,\n    modelledCostZar: 0,\n    llmPrompt,\n    labels,\n  },\n}];\n"
+      },
+      "id": "a1b2c3d4-0002-4000-8000-000000000002",
+      "name": "Normalise and local tiers",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $vars.SUPABASE_URL + '/rest/v1/merchant_cache?normalised_name=eq.' + encodeURIComponent($json.normalisedName) + '&select=category,normalised_name' }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "apikey",
+              "value": "={{ $vars.SUPABASE_SERVICE_ROLE }}"
+            },
+            {
+              "name": "Authorization",
+              "value": "={{ 'Bearer ' + $vars.SUPABASE_SERVICE_ROLE }}"
+            },
+            {
+              "name": "Accept",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "a1b2c3d4-0003-4000-8000-000000000003",
+      "name": "Lookup merchant cache",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        720,
+        300
+      ],
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "language": "javaScript",
+        "jsCode": "const prior = $('Normalise and local tiers').item.json;\nlet row = null;\nif (Array.isArray($json)) row = $json[0] || null;\nelse if ($json && $json.category) row = $json;\n\nif (row && row.category) {\n  return [{\n    json: {\n      ...prior,\n      category: row.category,\n      tier: 'cache',\n      needsLlm: false,\n      modelledCostZar: 0,\n    },\n  }];\n}\nreturn [{ json: prior }];\n"
+      },
+      "id": "a1b2c3d4-0004-4000-8000-000000000004",
+      "name": "Apply cache",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "needs-llm",
+              "leftValue": "={{ $json.needsLlm }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a1b2c3d4-0005-4000-8000-000000000005",
+      "name": "Needs a model?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1200,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "={{ 'Bearer ' + $vars.OPENAI_API_KEY }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'gpt-4o-mini', temperature: 0, max_tokens: 16, messages: [{ role: 'system', content: 'Reply with exactly one category label and nothing else.' }, { role: 'user', content: $json.llmPrompt }] }) }}",
+        "options": {}
+      },
+      "id": "a1b2c3d4-0006-4000-8000-000000000006",
+      "name": "Ask the model",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1440,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "language": "javaScript",
+        "jsCode": "const prior = $('Apply cache').item.json;\nconst content = ($json.choices?.[0]?.message?.content || '').trim();\nconst category = (prior.labels || []).find((label) => label.toLowerCase() === content.toLowerCase()) || 'Uncategorised';\nreturn [{\n  json: {\n    ...prior,\n    category,\n    tier: 'llm',\n    needsLlm: false,\n    modelledCostZar: 2,\n    provider: 'openai',\n    promptTokens: $json.usage?.prompt_tokens ?? null,\n    completionTokens: $json.usage?.completion_tokens ?? null,\n  },\n}];\n"
+      },
+      "id": "a1b2c3d4-0007-4000-8000-000000000007",
+      "name": "Read the label",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1680,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "language": "javaScript",
+        "jsCode": "const item = $json;\nreturn [{\n  json: {\n    ...item,\n    writeCache: item.tier !== 'cache' && Boolean(item.category),\n    modelledCostZar: item.tier === 'llm' ? 2 : Number(item.modelledCostZar || 0),\n  },\n}];\n"
+      },
+      "id": "a1b2c3d4-0008-4000-8000-000000000008",
+      "name": "Final record",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1680,
+        460
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "write-cache",
+              "leftValue": "={{ $json.writeCache }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a1b2c3d4-0013-4000-8000-000000000013",
+      "name": "Write the cache?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1920,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $vars.SUPABASE_URL + '/rest/v1/merchant_cache?on_conflict=normalised_name' }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "apikey",
+              "value": "={{ $vars.SUPABASE_SERVICE_ROLE }}"
+            },
+            {
+              "name": "Authorization",
+              "value": "={{ 'Bearer ' + $vars.SUPABASE_SERVICE_ROLE }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Prefer",
+              "value": "resolution=merge-duplicates,return=minimal"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ normalised_name: $('Final record').item.json.normalisedName, display_name: $('Final record').item.json.merchantName, category: $('Final record').item.json.category, source: $('Final record').item.json.tier === 'llm' ? 'llm' : $('Final record').item.json.tier, confidence: $('Final record').item.json.tier === 'llm' ? 0.7 : 0.95 }) }}",
+        "options": {}
+      },
+      "id": "a1b2c3d4-0009-4000-8000-000000000009",
+      "name": "Remember merchant",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1680,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $vars.SUPABASE_URL + '/rest/v1/transactions?on_conflict=uuid' }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "apikey",
+              "value": "={{ $vars.SUPABASE_SERVICE_ROLE }}"
+            },
+            {
+              "name": "Authorization",
+              "value": "={{ 'Bearer ' + $vars.SUPABASE_SERVICE_ROLE }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Prefer",
+              "value": "resolution=merge-duplicates,return=representation"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ uuid: $('Final record').item.json.uuid, account_id: $('Final record').item.json.accountId || '1001284761', type: $('Final record').item.json.type || 'DEBIT', transaction_type: $('Final record').item.json.transactionType || 'CardPurchases', status: $('Final record').item.json.status || 'POSTED', description: $('Final record').item.json.description || $('Final record').item.json.merchantName, merchant_name: $('Final record').item.json.merchantName, normalised_merchant: $('Final record').item.json.normalisedName, mcc: $('Final record').item.json.mcc || null, card_number: $('Final record').item.json.cardNumber || null, transaction_date: $('Final record').item.json.transactionDate, posting_date: $('Final record').item.json.postingDate || $('Final record').item.json.transactionDate, value_date: $('Final record').item.json.valueDate || $('Final record').item.json.transactionDate, action_date: $('Final record').item.json.actionDate || $('Final record').item.json.transactionDate, amount: Number($('Final record').item.json.amount), currency: $('Final record').item.json.currency || 'ZAR', category: $('Final record').item.json.category, tier: $('Final record').item.json.tier, tier_detail: $('Final record').item.json.tier, modelled_cost_zar: Number($('Final record').item.json.modelledCostZar || 0), actual_cost_zar: 0 }) }}",
+        "options": {}
+      },
+      "id": "a1b2c3d4-0010-4000-8000-000000000010",
+      "name": "Insert transaction",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1960,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ category: $('Final record').item.json.category, tier: $('Final record').item.json.tier, modelledCostZar: $('Final record').item.json.modelledCostZar, normalisedName: $('Final record').item.json.normalisedName, uuid: $('Final record').item.json.uuid }) }}",
+        "options": {}
+      },
+      "id": "a1b2c3d4-0011-4000-8000-000000000011",
+      "name": "Reply",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        2200,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Cent\\n\\nOne transaction in. Cache hit is free. Otherwise rules and MCC run in the code node. Only a genuine miss calls gpt-4o-mini, and the label is written to merchant_cache so the next swipe of that merchant is free.\\n\\nModelled cost is R2 on the LLM branch — the October 2022 OfferZen figure — and R0 otherwise.\\n\\nVariables: SUPABASE_URL, SUPABASE_SERVICE_ROLE, OPENAI_API_KEY.\\nUse the service role. Do not put it in the browser.\\n\\nThe embedding tier lives in the Node service, not here.",
+        "width": 520,
+        "height": 220
+      },
+      "id": "a1b2c3d4-0012-4000-8000-000000000012",
+      "name": "Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        240,
+        40
+      ]
+    }
+  ],
+  "connections": {
+    "Incoming transaction": {
+      "main": [
+        [
+          {
+            "node": "Normalise and local tiers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalise and local tiers": {
+      "main": [
+        [
+          {
+            "node": "Lookup merchant cache",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lookup merchant cache": {
+      "main": [
+        [
+          {
+            "node": "Apply cache",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Apply cache": {
+      "main": [
+        [
+          {
+            "node": "Needs a model?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Needs a model?": {
+      "main": [
+        [
+          {
+            "node": "Ask the model",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Final record",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask the model": {
+      "main": [
+        [
+          {
+            "node": "Read the label",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read the label": {
+      "main": [
+        [
+          {
+            "node": "Final record",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Final record": {
+      "main": [
+        [
+          {
+            "node": "Write the cache?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write the cache?": {
+      "main": [
+        [
+          {
+            "node": "Remember merchant",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Insert transaction",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Remember merchant": {
+      "main": [
+        [
+          {
+            "node": "Insert transaction",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Insert transaction": {
+      "main": [
+        [
+          {
+            "node": "Reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
