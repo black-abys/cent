@@ -9,6 +9,8 @@ server {
     proxy_pass http://api:4317;
     proxy_http_version 1.1;
     proxy_set_header Host $host;
+    # Filled in from the ADMIN_TOKEN env var when the container starts.
+    proxy_set_header Authorization "Bearer ${ADMIN_TOKEN}";
   }
 
   location / {
