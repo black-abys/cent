@@ -17,12 +17,13 @@ This project is not affiliated with Investec, OfferZen, or the people named in t
 Docker Compose is the whole app: Postgres, the API, and the built UI.
 
 ```bash
+cp .env.example .env   # then set POSTGRES_PASSWORD and ADMIN_TOKEN (e.g. openssl rand -hex 24)
 docker compose up --build
 ```
 
 Open [http://localhost:4318](http://localhost:4318). The sample statement loads itself. No API key.
 
-To work on it without rebuilding images, start only the database and run the dev servers. The example env points at the published Postgres port.
+To work on it without rebuilding images, start only the database and run the dev servers. The example env points at the Postgres port, which is published on 127.0.0.1 only.
 
 ```bash
 docker compose up db -d
@@ -33,6 +34,8 @@ npm run dev
 ```
 
 The UI is [http://localhost:4318](http://localhost:4318) and the API is [http://localhost:4317](http://localhost:4317). `npm install` also installs the `server` and `web` packages.
+
+**Security.** Every published port is bound to `127.0.0.1`. Import, reset and recategorise need `Authorization: Bearer $ADMIN_TOKEN`; with no `ADMIN_TOKEN` set they are switched off. The Compose web container (nginx) and the Vite dev proxy add the header on the way to the API, so the token is never in the browser bundle. That means anyone who can reach the UI port can use those buttons, so keep it on localhost or put your own login in front before exposing it. Cross-origin browser calls are refused unless their origin is listed in `ALLOWED_ORIGINS`.
 
 Optional: set `OPENAI_API_KEY` in `.env` (or in the shell before `docker compose up`). The LLM tier then calls `gpt-4o-mini`. Without a key, a small keyword stand-in answers, and actual API spend stays R0. The cost column is still the modelled R2 from the article, so the comparison does not depend on a key.
 

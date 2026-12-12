@@ -15,8 +15,14 @@ import { EMBED_THRESHOLD } from './pipeline.js';
 pg.types.setTypeParser(1082, (value) => value);
 pg.types.setTypeParser(1700, (value) => (value == null ? null : Number(value)));
 
-export const pool = new pg.Pool({
-  connectionString: process.env.DATABASE_URL || 'postgres://cent:cent@localhost:54329/cent',
+// Created on first use so DATABASE_URL can come from the .env file that index.js loads after imports run.
+let sharedPool;
+export const pool = new Proxy({}, {
+  get(_target, prop) {
+    sharedPool ??= new pg.Pool({ connectionString: process.env.DATABASE_URL });
+    const value = sharedPool[prop];
+    return typeof value === 'function' ? value.bind(sharedPool) : value;
+  },
 });
 
 export async function waitForDb(attempts = 30) {

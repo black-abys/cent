@@ -5,6 +5,7 @@ import { runEval } from './eval.js';
 import { parseCsv, rowToTransaction } from './csv.js';
 import { correctCategory, importTransactions, listTransactions, migrate, pool, reloadSample, seedIfEmpty, summary, waitForDb } from './db.js';
 import { root } from './paths.js';
+import { corsFromEnv, requireAdmin } from './auth.js';
 
 function loadEnv() {
   const file = path.join(root, '.env');
@@ -24,16 +25,7 @@ loadEnv();
 
 const app = express();
 app.use(express.json({ limit: '2mb' }));
-app.use((req, res, next) => {
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
-  res.setHeader('Access-Control-Allow-Methods', 'GET,POST,PATCH,OPTIONS');
-  if (req.method === 'OPTIONS') {
-    res.sendStatus(204);
-    return;
-  }
-  next();
-});
+app.use(corsFromEnv);
 
 app.get('/api/health', async (_req, res, next) => {
   try {
@@ -65,7 +57,7 @@ app.get('/api/transactions', async (_req, res, next) => {
   }
 });
 
-app.patch('/api/transactions/:uuid/category', async (req, res, next) => {
+app.patch('/api/transactions/:uuid/category', requireAdmin, async (req, res, next) => {
   try {
     res.json(await correctCategory(req.params.uuid, req.body?.category));
   } catch (error) {
@@ -73,7 +65,7 @@ app.patch('/api/transactions/:uuid/category', async (req, res, next) => {
   }
 });
 
-app.post('/api/import', async (req, res, next) => {
+app.post('/api/import', requireAdmin, async (req, res, next) => {
   try {
     const csv = req.body?.csv;
     if (typeof csv !== 'string' || csv.trim() === '') {
@@ -86,7 +78,7 @@ app.post('/api/import', async (req, res, next) => {
   }
 });
 
-app.post('/api/reset', async (_req, res, next) => {
+app.post('/api/reset', requireAdmin, async (_req, res, next) => {
   try {
     res.json(await reloadSample());
   } catch (error) {
@@ -136,12 +128,22 @@ app.use((error, _req, res, _next) => {
 });
 
 const port = Number(process.env.PORT || 4317);
+// Loopback by default. The Compose file sets HOST=0.0.0.0 inside the container only.
+const host = process.env.HOST || '127.0.0.1';
+
+if (!process.env.DATABASE_URL) {
+  console.error('DATABASE_URL is not set. Copy .env.example to .env and fill it in.');
+  process.exit(1);
+}
+if (!process.env.ADMIN_TOKEN) {
+  console.warn('ADMIN_TOKEN is not set: import, reset and recategorise are disabled.');
+}
 
 waitForDb()
   .then(migrate)
   .then(seedIfEmpty)
   .then((seed) => {
-    app.listen(port, '0.0.0.0', () => {
+    app.listen(port, host, () => {
       const loaded = seed.seeded ? `loaded ${seed.inserted} sample transactions` : `${seed.count} transactions already in the ledger`;
       console.log(`cent api on :${port} — ${loaded}`);
     });

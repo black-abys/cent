@@ -1,12 +1,14 @@
+# Every published port is bound to 127.0.0.1, so nothing is reachable from other machines.
+# Copy .env.example to .env and set POSTGRES_PASSWORD and ADMIN_TOKEN before `docker compose up`.
 services:
   db:
     image: postgres:16-alpine
     environment:
       POSTGRES_USER: cent
-      POSTGRES_PASSWORD: cent
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
       POSTGRES_DB: cent
     ports:
-      - "54329:5432"
+      - "127.0.0.1:54329:5432"
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U cent -d cent"]
       interval: 2s
@@ -20,12 +22,14 @@ services:
       context: .
       dockerfile: server/Dockerfile
     environment:
-      DATABASE_URL: postgres://cent:cent@db:5432/cent
+      DATABASE_URL: postgres://cent:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/cent
       PORT: "4317"
+      HOST: 0.0.0.0
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?Set ADMIN_TOKEN in .env}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       USDZAR: ${USDZAR:-18.50}
     ports:
-      - "4317:4317"
+      - "127.0.0.1:4317:4317"
     depends_on:
       db:
         condition: service_healthy
@@ -34,8 +38,11 @@ services:
     build:
       context: .
       dockerfile: web/Dockerfile
+    environment:
+      # nginx adds this header when it proxies /api, so the token never reaches the browser bundle.
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?Set ADMIN_TOKEN in .env}
     ports:
-      - "4318:80"
+      - "127.0.0.1:4318:80"
     depends_on:
       - api
 
